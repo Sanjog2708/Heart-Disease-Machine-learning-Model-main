@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+
+# Jupyter Notebook Checkpoints (if any)
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE & OS specific
+.vscode/
+.idea/
+.DS_Store
+
+# Model files (optional if not uploading to repo)
+*.pkl
+
+# Log files
+*.log
+
+# Postman collection/local testing files (optional)
+*.postman_collection.json
